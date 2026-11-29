@@ -16,24 +16,24 @@
 </div>
 
 ---
-  - **Total proxy:** ±25208
-  - **Last update:** Sat, 28 Nov 26 21:39:20 WIB
+  - **Total proxy:** ±27055
+  - **Last update:** Sun, 29 Nov 26 12:25:38 WIB
 
 #### Download
   Copy and paste one of the codes below into the terminal.
-  - **ALL** (25208)
+  - **ALL** (27055)
     ```bash
     curl https://raw.githubusercontent.com/tuanminpay/live-proxy/master/all.txt -o all.txt
     ```
-  - **HTTP** (8157)
+  - **HTTP** (7863)
     ```bash
     curl https://raw.githubusercontent.com/tuanminpay/live-proxy/master/http.txt -o http.txt
     ```
-  - **SOCKS4** (6885)
+  - **SOCKS4** (8674)
     ```bash
     curl https://raw.githubusercontent.com/tuanminpay/live-proxy/master/socks4.txt -o socks4.txt
     ```
-  - **SOCKS5** (10166)
+  - **SOCKS5** (10518)
     ```bash
     curl https://raw.githubusercontent.com/tuanminpay/live-proxy/master/socks5.txt -o socks5.txt
     ```
